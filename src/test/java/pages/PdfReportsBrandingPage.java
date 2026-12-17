@@ -10,10 +10,10 @@ import java.util.List;
 
 public class PdfReportsBrandingPage extends BasePage {
 
-    private final By titleLocator = By.cssSelector(".lgt-col-md-18 > div:first-child");
+    private final By titleLocator = By.xpath("//div[text()='Отчёты PDF и брендирование']");
     private final By tabNavigationLocator = By.cssSelector(".lgt-tabs-nav-list [role='tab']");
     private final By alertWarningLocator = By.className("lgt-alert-warning");
-    private static final String INPUT_FIELD_PATTERN = "#rc-tabs-0-panel-1 %s";
+    private static final String INPUT_FIELD_PATTERN = ".lgt-tabs-content.lgt-tabs-content-active %s";
     private final By sloganInputFieldLocator = By.cssSelector(INPUT_FIELD_PATTERN.formatted("input.lgt-input"));
     private final By logoInputFieldLocator = By.cssSelector(INPUT_FIELD_PATTERN.formatted("input[name='logo']"));
     private final By introInputFieldLocator = By.cssSelector(INPUT_FIELD_PATTERN.formatted("textarea.lgt-input:first-child"));

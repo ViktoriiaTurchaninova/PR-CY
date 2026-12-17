@@ -5,12 +5,12 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 
 public class LoginModalPage extends BasePage {
+    private final By loginModalLocator = By.className("lgt-modal-body");
+    private final By loginWithPasswordLocator = By.cssSelector("a[href*='oauthGetLoginUrl']");
+
     public LoginModalPage(WebDriver driver) {
         super(driver);
     }
-
-    private final By loginModalLocator = By.className("lgt-modal-body");
-    private final By loginWithPasswordLocator = By.cssSelector("a[href*='oauthGetLoginUrl']");
 
     public void clickLoginWithPassword() {
         wait.until(ExpectedConditions.visibilityOfElementLocated(loginModalLocator));

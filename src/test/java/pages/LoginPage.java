@@ -6,14 +6,14 @@ import user.User;
 
 public class LoginPage extends BasePage {
 
-    public LoginPage(WebDriver driver) {
-        super(driver);
-    }
-
     private final By loginWithPasswordLocator = By.cssSelector("div.auth-seg [ng-class*=loginForm]");
     private final By emailLocator = By.id("email");
     private final By passwordLocator = By.id("password");
     private final By loginButtonLocator = By.xpath("//button[text()='Войти']");
+
+    public LoginPage(WebDriver driver) {
+        super(driver);
+    }
 
     public void checkValueAutSeg() {
         if (!driver.findElement(passwordLocator).isDisplayed()) {
